@@ -1,0 +1,19 @@
+button{
+    background-color: transparent;
+    border: 1px solid black;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: black;
+}
+.active-btn{
+    background-color: black;
+    color: blanchedalmond;
+}
+.hover-btn{
+    background-color: violet;
+    color: blanchedalmond;
+}
+.dbl-btn{
+    background-color: tomato;
+    color: blanchedalmond;
+}
